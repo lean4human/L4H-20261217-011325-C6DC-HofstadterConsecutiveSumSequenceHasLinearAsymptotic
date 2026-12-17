@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-011325-C6DC-HofstadterConsecutiveSumSequenceHasLinearAsymptotic",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "960045a24bd32f320884dbe7fad261793d44b7b64d24f9a197d26e4bfd32fd1b",
+      "source": {
+        "revision": "ead34d5406ffd228477c97dc8e9391dc500033f3",
+        "path": "README.md",
+        "sha256": "c380ec4f31f8096d426dbd2fdddaaacae80d3cdbffa38fcd74a2916e09a56402",
+        "authors": [
+          "Douglas Hofstadter"
+        ],
+        "locator": "Erdős 1977, printed p. 71, first Hofstadter problem. Erdős Problem 423, final sentence of the paragraph on growth bounds in the discussion of the problem.",
+        "prior_credit": "Douglas Hofstadter posed the asymptotic question, recorded by Paul Erdős. Thomas F. Bloom’s Erdős Problems page states the precise conjecture. Quanyu Tang gives supporting numerical evidence and proves quantitative growth bounds."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does the Hofstadter consecutive-sum sequence satisfy $a_n=n+o(n)$ as $n\\to\\infty$? Equivalently, does $a_n/n$ tend to $1$?",
+          "title": "Asymptotic growth of the Hofstadter consecutive-sum sequence",
+          "value": "The statement asks whether the excess over the index is sublinear. For this strictly increasing sequence, that would imply that the omitted positive integers have natural density zero."
+        },
+        "zh": {
+          "statement": "当 $n\\to\\infty$ 时，霍夫施塔特连续和数列是否满足 $a_n=n+o(n)$？等价地，$a_n/n$ 是否趋于 $1$？",
+          "title": "霍夫施塔特连续和数列的渐近增长",
+          "value": "这个命题问数列项值超出下标的部分是否为次线性量。若成立，这个严格递增数列所遗漏的正整数集合的自然密度为零。"
+        }
+      }
+    }
+  }
 }
